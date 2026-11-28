@@ -1,0 +1,65 @@
+[
+	{
+		"feature": "workbench-modal",
+		"caption": "The Agent Prompt Bench modal parses template variables into a live form, displays token and section breakdowns, lints secrets, and copies the rendered prompt in one click.",
+		"note": "Code Review Prompt.md",
+		"zoom": 0.9,
+		"eval": "app.plugins.plugins['agent-prompt-bench']?.closeActiveModal(); 'ok'",
+		"commands": ["agent-prompt-bench:open-prompt-bench"],
+		"wait": 800,
+		"after": "app.plugins.plugins['agent-prompt-bench']?.closeActiveModal(); 'ok'"
+	},
+	{
+		"feature": "assertions-and-diff",
+		"caption": "The local assertions tab checks required headings, forbidden patterns, secret-free content, token ceilings, and JSON schema keys.",
+		"note": "Code Review Prompt.md",
+		"zoom": 0.9,
+		"eval": "app.plugins.plugins['agent-prompt-bench']?.closeActiveModal(); 'ok'",
+		"commands": ["agent-prompt-bench:open-prompt-assertions"],
+		"wait": 800,
+		"after": "app.plugins.plugins['agent-prompt-bench']?.closeActiveModal(); 'ok'"
+	},
+	{
+		"feature": "what-pro-demos",
+		"caption": "The interactive What pro adds modal previews side-by-side snapshot diffs, local assertion checklists, and batch matrix export.",
+		"note": "Code Review Prompt.md",
+		"zoom": 0.95,
+		"eval": "app.plugins.plugins['agent-prompt-bench']?.closeActiveModal(); 'ok'",
+		"commands": ["agent-prompt-bench:open-what-pro"],
+		"wait": 700,
+		"after": "app.plugins.plugins['agent-prompt-bench']?.closeActiveModal(); 'ok'"
+	},
+	{
+		"feature": "settings-panel",
+		"caption": "Settings configures the default copy target, token budgets, secret-copy guard, Pro snapshot and export folders, and default assertions.",
+		"note": "Code Review Prompt.md",
+		"zoom": 0.95,
+		"eval": "app.plugins.plugins['agent-prompt-bench']?.closeActiveModal(); app.setting.open(); app.setting.openTabById('agent-prompt-bench'); 'ok'",
+		"after": "app.setting.close(); 'ok'",
+		"commands": []
+	},
+	{
+		"feature": "walkthrough",
+		"caption": "Open the live prompt workbench, inspect local assertions, and preview Pro snapshot diffs and matrix export.",
+		"frames": [
+			{
+				"note": "Code Review Prompt.md",
+				"zoom": 0.9,
+				"commands": ["agent-prompt-bench:open-prompt-bench"],
+				"hold": 1800
+			},
+			{
+				"note": "Code Review Prompt.md",
+				"zoom": 0.9,
+				"commands": ["agent-prompt-bench:open-prompt-assertions"],
+				"hold": 1800
+			},
+			{
+				"note": "Code Review Prompt.md",
+				"zoom": 0.95,
+				"commands": ["agent-prompt-bench:open-what-pro"],
+				"hold": 1800
+			}
+		]
+	}
+]

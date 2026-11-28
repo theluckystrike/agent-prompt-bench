@@ -1,0 +1,11 @@
+{
+	"id": "agent-prompt-bench",
+	"name": "Agent Prompt Bench",
+	"version": "1.0.0",
+	"minAppVersion": "1.13.4",
+	"description": "Fill prompt variables, estimate tokens, lint secrets, and compare prompt versions in your vault.",
+	"author": "Michael Lip",
+	"authorUrl": "https://github.com/theluckystrike",
+	"fundingUrl": "https://github.com/sponsors/theluckystrike",
+	"isDesktopOnly": false
+}

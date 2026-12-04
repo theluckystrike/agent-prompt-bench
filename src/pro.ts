@@ -5,8 +5,8 @@ import type { SponsorsConfig, SponsorsManager } from './license/index';
 export const SPONSORS: SponsorsConfig = {
 	clientId: 'Ov23lic5UPGPZqhBlBGg',
 	sponsorLogin: 'theluckystrike',
-	minMonthlyUsd: 5,
-	oneTimeUsd: 15,
+	minMonthlyUsd: 9,
+	oneTimeUsd: 29,
 	oneTimeMonths: 0,
 	scope: 'read:user',
 };
@@ -14,7 +14,7 @@ export const SPONSORS: SponsorsConfig = {
 export const PRO_UI = {
 	proSummary:
 		'Pro adds vault-stored prompt version snapshots (v1, v2, ...) with a side-by-side line diff viewer, local assertion checklists (required headings, forbidden regex and secrets, max-token ceiling, JSON keys), and batch matrix export of prompt variants in JSON or Markdown.',
-	priceText: 'Sponsor $5 a month, or $15 once. When you have paid $15 in total, Pro stays on.',
+	priceText: 'Sponsor $9 a month, or $29 once. When you have paid $29 in total, Pro stays on.',
 };
 
 export function proGoUrl(source: 'settings' | 'modal' | 'notice'): string {
